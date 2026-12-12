@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Children | ADHVENTURE</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="/">ADH<span>VENTURE</span></a>
+    <nav><a href="/">My Children</a></nav>
+  </header>
+
+  <main>
+    <h1>My Children</h1>
+    <p class="lead">Add a child profile, then start a game session for that child.</p>
+
+    <section class="card">
+      <h2>Add a child</h2>
+      <div id="form-notice" class="notice hidden"></div>
+      <form id="child-form" novalidate>
+        <div class="form-row">
+          <div class="field" id="field-name">
+            <label for="name">Child's name</label>
+            <input id="name" name="name" autocomplete="off" placeholder="e.g. Sara">
+            <div class="error" id="error-name"></div>
+          </div>
+          <div class="field" id="field-age">
+            <label for="age">Age (6 to 12)</label>
+            <input id="age" name="age" inputmode="numeric" placeholder="e.g. 8">
+            <div class="error" id="error-age"></div>
+          </div>
+          <button type="submit" id="add-btn">Add child</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Child profiles</h2>
+      <div id="list-notice" class="notice error hidden"></div>
+      <ul class="child-list" id="child-list"></ul>
+      <p class="empty hidden" id="empty">No child profiles yet. Add one above to start playing.</p>
+    </section>
+  </main>
+
+  <script type="module" src="/js/pages/children.js"></script>
+</body>
+</html>

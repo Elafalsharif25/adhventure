@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Star Catcher | ADHVENTURE</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="/">ADH<span>VENTURE</span></a>
+    <nav><a href="/">My Children</a></nav>
+  </header>
+
+  <main class="game-screen">
+    <div id="error" class="notice error hidden"></div>
+
+    <!-- 1. Story and instructions (FR3.3) -->
+    <section class="card" id="screen-intro">
+      <h1>Star Catcher</h1>
+      <p class="story">Hi <strong id="child-name">friend</strong>! The young wizard needs your help.
+        Magic stars are falling from the night sky. Catch each one as fast as you can!</p>
+      <ol class="steps">
+        <li>Wait until a <strong>star</strong> appears.</li>
+        <li>As soon as you see it, <strong>click, tap, or press the space bar</strong>.</li>
+        <li>Don't press before the star appears!</li>
+      </ol>
+      <button id="btn-practice">Try a practice round</button>
+    </section>
+
+    <!-- 2. Ready after practice (FR3.4) -->
+    <section class="card hidden" id="screen-ready">
+      <h1>Great practice!</h1>
+      <p class="story">Now the real adventure begins. There are 20 stars to catch.</p>
+      <button id="btn-start">Start the adventure</button>
+    </section>
+
+    <!-- 3. Play area -->
+    <section class="hidden" id="screen-play">
+      <div class="hud">
+        <span id="hud-mode">Practice</span>
+        <span id="hud-progress">Star 0 of 0</span>
+        <span id="hud-level">Level 1</span>
+      </div>
+      <div class="play-area" id="play-area" tabindex="0" aria-label="Game area">
+        <div class="feedback" id="feedback"></div>
+        <div class="hint">Click, tap, or press space when you see the star</div>
+      </div>
+    </section>
+
+    <!-- 4. End of the mini-game -->
+    <section class="card hidden" id="screen-done">
+      <div class="stars-earned" id="star-big"></div>
+      <h1>You earned a magic star!</h1>
+      <p class="story" id="save-status">Saving your results...</p>
+      <button id="btn-retry" class="hidden">Try saving again</button>
+      <a class="btn secondary hidden" id="btn-results" href="#">See the results</a>
+    </section>
+  </main>
+
+  <script type="module" src="/js/pages/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "adhventure",
+  "version": "0.1.0",
+  "description": "ADHVENTURE Sprint 1: child profiles, Reaction-Time mini-game, results",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-reporter=spec \"tests/unit/*.test.js\""
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "chart.js": "^4.6.3",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  },
+  "type": "module"
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results | ADHVENTURE</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/vendor/chart.umd.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="/">ADH<span>VENTURE</span></a>
+    <nav><a href="/">My Children</a></nav>
+  </header>
+
+  <main>
+    <h1 id="title">Results</h1>
+    <p class="lead" id="subtitle">Star Catcher (Reaction-Time mini-game)</p>
+    <div id="error" class="notice error hidden"></div>
+
+    <section id="no-results" class="card hidden">
+      <p class="empty">No completed sessions yet. Play a game first to see results here.</p>
+      <a class="btn" id="play-link" href="#">Play now</a>
+    </section>
+
+    <div id="results" class="hidden">
+      <section class="card">
+        <h2>Latest session <small id="latest-date" class="empty"></small></h2>
+        <div class="metrics" id="metrics"></div>
+      </section>
+
+      <section class="card">
+        <h2>Response time for each star</h2>
+        <canvas id="rt-chart" height="110"></canvas>
+      </section>
+
+      <section class="card">
+        <h2>Previous sessions</h2>
+        <table class="history">
+          <thead><tr><th>Date</th><th>Accuracy</th><th>Mean RT</th><th>Variability</th><th>Missed</th><th>Too early</th><th>Final level</th></tr></thead>
+          <tbody id="history"></tbody>
+        </table>
+      </section>
+
+      <!-- FR8.5 -->
+      <p class="disclaimer">These results are for screening and awareness only. They are not a
+        medical diagnosis. If you are worried about your child's attention, please consult a
+        qualified specialist.</p>
+    </div>
+  </main>
+
+  <script type="module" src="/js/pages/results.js"></script>
+</body>
+</html>
